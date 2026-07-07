@@ -9,31 +9,48 @@ import { fadeUp } from "@/lib/motion/fade";
 const stackGroups = [
   {
     category: "Frontend",
-    items: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"]
+    items: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Framer Motion"]
   },
   {
     category: "Backend",
-    items: ["Node.js", "Python", "Next.js API", "tRPC", "REST APIs"]
+    items: ["Node.js", "Express.js", "Python", "REST APIs", "Prisma"]
   },
   {
     category: "AI / Machine Learning",
-    items: ["OpenAI API", "PyTorch", "PettingZoo", "Gymnasium", "LangChain"]
+    items: ["OpenAI API", "LangChain", "PyTorch", "PettingZoo", "Gymnasium", "NumPy", "Pandas", "Scikit-learn"]
   },
   {
     category: "Databases",
-    items: ["PostgreSQL", "Prisma", "Redis"]
+    items: ["PostgreSQL", "MongoDB", "MySQL", "Redis"]
   },
   {
     category: "Developer Tools",
-    items: ["Git", "Docker", "Vercel", "ESLint", "Turbopack"]
+    items: ["Git", "GitHub", "Docker", "Vercel", "VS Code"]
   }
+];
+
+const csFoundations = [
+  "Data Structures & Algorithms",
+  "Object-Oriented Programming",
+  "Operating Systems",
+  "Database Management Systems",
+  "Software Engineering",
+  "Computer Networks",
+  "Machine Learning",
+  "Data Analytics",
+  "Big Data",
+  "Robotics & Autonomous Systems",
+  "Digital Twins"
 ];
 
 export function TechStackSection() {
   return (
     <>
       <Section id="tech" containerSize="standard" spacing="md" background="default">
-        <SectionHeader title="Tech Stack" />
+        <SectionHeader 
+          title="Skills & Technologies" 
+          description="Technologies I actively work with and core computer science areas I have studied." 
+        />
         
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {stackGroups.map((group, i) => (
@@ -59,6 +76,25 @@ export function TechStackSection() {
             </motion.div>
           ))}
         </div>
+        
+        <motion.div
+          variants={fadeUp}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true }}
+          className="mt-12 flex flex-col"
+        >
+          <h4 className="text-sm font-semibold text-foreground-muted uppercase tracking-wider mb-5">
+            Computer Science Foundations
+          </h4>
+          <div className="flex flex-wrap gap-2.5">
+            {csFoundations.map(item => (
+              <span key={item} className="px-2.5 py-1.5 rounded-md border border-border/60 bg-transparent text-xs font-medium text-foreground-muted transition-colors hover:text-foreground hover:border-border">
+                {item}
+              </span>
+            ))}
+          </div>
+        </motion.div>
       </Section>
       <SectionDivider />
     </>
