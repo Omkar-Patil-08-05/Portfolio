@@ -40,8 +40,7 @@ export function DesktopNav({ activeSection }: DesktopNavProps) {
         href="/resume.pdf" 
         target="_blank" 
         rel="noopener noreferrer" 
-        download
-        aria-label="Download Resume"
+        aria-label="View Resume"
         className="ml-2 h-9 px-4 inline-flex items-center justify-center rounded-lg bg-foreground text-background text-sm font-medium hover:scale-[1.02] active:scale-[0.98] transition-all focus-visible:outline-2 focus-visible:outline-primary"
       >
         Resume

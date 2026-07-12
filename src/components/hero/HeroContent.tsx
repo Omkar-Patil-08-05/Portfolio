@@ -51,8 +51,8 @@ export function HeroContent() {
           <div className="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-out rounded-lg"></div>
         </a>
         
-        <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" download aria-label="Download Resume" className="flex items-center justify-center h-12 w-full sm:w-auto px-8 rounded-lg bg-surface-100 border border-border/60 text-foreground font-medium transition-all duration-300 hover:bg-surface-200 hover:scale-[1.02] active:scale-[0.98] shadow-sm shadow-black/20 focus-visible:outline-2 focus-visible:outline-primary focus-visible:outline-offset-2">
-          Download Resume
+        <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" aria-label="View Resume" className="flex items-center justify-center h-12 w-full sm:w-auto px-8 rounded-lg bg-surface-100 border border-border/60 text-foreground font-medium transition-all duration-300 hover:bg-surface-200 hover:scale-[1.02] active:scale-[0.98] shadow-sm shadow-black/20 focus-visible:outline-2 focus-visible:outline-primary focus-visible:outline-offset-2">
+          View Resume
         </a>
       </motion.div>
 

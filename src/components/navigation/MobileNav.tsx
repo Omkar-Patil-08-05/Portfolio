@@ -120,8 +120,7 @@ export function MobileNav({ activeSection }: MobileNavProps) {
                   href="/resume.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
-                  download
-                  aria-label="Download Resume"
+                  aria-label="View Resume"
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.4, duration: 0.4, ease: easePremium }}
